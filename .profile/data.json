@@ -1,5 +1,5 @@
 {
- "key": "37ea749e",
+ "key": "3331d361",
  "stars": 0,
  "contributions": 132,
  "repos": 4,
@@ -121,7 +121,7 @@
    "url": "https://github.com/entinyGram/android",
    "text": "Custom-pilled Telegram Android patchset — Ghost Mode privacy, anti-deletion, restrictions bypass, free AI translation, and zero ads.",
    "fork": true,
-   "stars": 181,
+   "stars": 184,
    "language": "Kotlin",
    "topics": [
     "adblock",
