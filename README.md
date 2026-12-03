@@ -1,11 +1,41 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="entaytion" />
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m entaytion"></picture>
+# entaytion
 
-<a href="https://github.com/entinyGram/android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-android-dark.svg"><img src="assets/project-android-light.svg" width="49%" alt="android"></picture></a>&nbsp;<a href="https://github.com/entinyGram/plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-plugins-dark.svg"><img src="assets/project-plugins-light.svg" width="49%" alt="plugins"></picture></a>
+developer and designer from ukraine.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+i build lightweight software, design interfaces and make small useful tools.
 
-<a href="https://metawka.github.io/expressive-profile/?from=entaytion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+[website](https://entaytion.is-a.dev) · [telegram](https://t.me/entaytion) · [support](https://entaytion.is-a.dev/donate)
 
-</div>
+## entinygram
+
+an independent ecosystem built around telegram.
+
+| project | description |
+| --- | --- |
+| [android](https://github.com/entinyGram/android) | an independent Jujutsu patchset for telegram android |
+| [desktop](https://github.com/entinyGram/desktop) | an experimental StGit patchset for telegram desktop |
+| [plugins](https://github.com/entinyGram/plugins) | standalone plugins for the inugram engine |
+| [extera](https://github.com/entinyGram/extera) | experimental python plugin engine integration |
+
+## lezneve
+
+small, independent software without unnecessary complexity.
+
+| project | description |
+| --- | --- |
+| [kadr](https://github.com/lezneve/kadr) | native windows screenshot utility |
+| [ryad](https://github.com/lezneve/ryad) | lightweight text editor with persistent drafts |
+| [entiny-icons](https://github.com/lezneve/entiny-icons) | custom 24 × 24 svg icon library |
+| [iconify-mcp](https://github.com/lezneve/iconify-mcp) | icon discovery and retrieval through mcp |
+
+## experiments
+
+- [avrora](https://github.com/lezneve/AvroraParser), [kopiyochka](https://github.com/lezneve/KopiyochkaParser) and [shchodnia](https://github.com/lezneve/ShchodniaParser): retail catalog and price analysis tools.
+
+## organizations
+
+[entinyGram](https://github.com/entinyGram) · [lezneve](https://github.com/lezneve)
